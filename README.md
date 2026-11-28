@@ -6,6 +6,8 @@ The module does not change any existing Magento behaviour. It adds two database 
 
 Product page: [kishansavaliya.com/magento-2-banner-slider.html](https://kishansavaliya.com/magento-2-banner-slider.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Sliders and slides are separate records: one slider can have many slides, and each slide is assigned to one slider ("Assign to Slider").
