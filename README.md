@@ -224,6 +224,10 @@ The tables `panth_banner_slider` and `panth_banner_slide` and the images in `pub
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-banner-slider/issues](https://github.com/mage2sk/module-banner-slider/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 [USER_GUIDE.md](USER_GUIDE.md) covers creating sliders and slides, placing a slider with the widget or a CMS directive, the slider options, CSS customisation and troubleshooting.
