@@ -40,7 +40,7 @@ class SliderFormDataProvider extends AbstractDataProvider
         if ($this->dataPersistor !== null) {
             $persisted = $this->dataPersistor->get('panth_banner_slider');
             if (!empty($persisted) && is_array($persisted)) {
-                $id = $persisted['slider_id'] ?? null;
+                $id = $persisted['slider_id'] ?? '';
                 $this->loadedData[$id] = $persisted;
                 $this->dataPersistor->clear('panth_banner_slider');
             }

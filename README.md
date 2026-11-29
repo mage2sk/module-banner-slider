@@ -33,7 +33,7 @@ Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed 
 |---|---|
 | Magento Open Source | 2.4.4 to 2.4.8 |
 | Adobe Commerce | 2.4.4 to 2.4.8 |
-| PHP | 8.1, 8.2, 8.3, 8.4 (`~8.1.0||~8.2.0||~8.3.0||~8.4.0`) |
+| PHP | 8.1, 8.2, 8.3, 8.4, 8.5 (`~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0`) |
 | Themes | Hyva (Alpine.js template) and Luma (RequireJS template) |
 
 The Magento version range is the one published on the product page. Composer constraints on Magento packages: `magento/framework ^103.0`, `magento/module-backend ^102.0`, `magento/module-cms ^104.0`, `magento/module-store ^101.1`, `magento/module-widget ^101.2`, `magento/module-media-storage ^100.4`, `magento/module-catalog ^104.0`, `magento/module-config ^101.2`, `magento/module-ui ^101.2`.
@@ -41,7 +41,7 @@ The Magento version range is the one published on the product page. Composer con
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.4 to 2.4.8
-- PHP 8.1, 8.2, 8.3 or 8.4
+- PHP 8.1, 8.2, 8.3 8.4 or 8.5
 - `mage2kishan/module-core` `^1.0.17` (required; provides the "Panth Extensions" admin menu and ACL parent, the theme detection helper and the upload extension policy)
 - Suggested: `hyva-themes/magento2-default-theme` when the Hyva template is used
 

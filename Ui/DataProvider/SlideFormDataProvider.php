@@ -97,7 +97,7 @@ class SlideFormDataProvider extends AbstractDataProvider
 
         $data = $this->dataPersistor->get('panth_banner_slide');
         if (!empty($data)) {
-            $id = $data['slide_id'] ?? null;
+            $id = $data['slide_id'] ?? '';
             $this->loadedData[$id] = $data;
             $this->dataPersistor->clear('panth_banner_slide');
         }
