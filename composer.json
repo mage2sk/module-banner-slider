@@ -2,7 +2,7 @@
     "name": "mage2kishan/module-banner-slider",
     "description": "Panth Banner Slider Module - Responsive banner slider widget with Luma and Hyva theme support",
     "type": "magento2-module",
-    "version": "1.0.19",
+    "version": "1.0.20",
     "license": "MIT",
     "authors": [
         {
@@ -11,7 +11,7 @@
         }
     ],
     "require": {
-        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0",
+        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
         "magento/framework": "^103.0",
         "magento/module-backend": "^102.0",
         "magento/module-cms": "^104.0",
